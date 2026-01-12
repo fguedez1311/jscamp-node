@@ -1,0 +1,7 @@
+{   "name":"ejemplo-de-node",
+    "version":"0.0.1",
+    "main":"index.js",
+    "type":"module",
+    "author":"Francisco",
+    "license":"MIT"
+}

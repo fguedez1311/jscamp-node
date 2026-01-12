@@ -1,0 +1,1 @@
+Hola, este es contenido del fichero archivo.txt
